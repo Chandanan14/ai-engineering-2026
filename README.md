@@ -16,26 +16,37 @@ Build strong foundations in AI Engineering and develop the skills required to be
 
 ## Learning Progress
 
-| Stage                   | Status      |
-| ----------------------- | ----------- |
-| Python Engineering      | Not Started |
-| AI & ML Foundations     | Not Started |
-| Deep Learning           | Not Started |
-| NLP                     | Not Started |
-| LLM Fundamentals        | Not Started |
-| RAG                     | Not Started |
-| AI Agents               | Not Started |
-| MCP & Tools             | Not Started |
-| Multi-Agent Systems     | Not Started |
+| Stage | Status |
+|---|---|
+| Python Engineering | In Progress |
+| AI & ML Foundations | Not Started |
+| Deep Learning | Not Started |
+| NLP | Not Started |
+| LLM Fundamentals | Not Started |
+| RAG | Not Started |
+| AI Agents | Not Started |
+| MCP & Tools | Not Started |
+| Multi-Agent Systems | Not Started |
 | Evaluation & Monitoring | Not Started |
-| Security & Guardrails   | Not Started |
+| Security & Guardrails | Not Started |
 | Deployment & Production | Not Started |
-| AskDocs Capstone        | Not Started |
+| AskDocs Capstone | Not Started |
 
 ## Projects
 
-Projects and practical implementations will be added as I progress.
+### 1. Folder-Based Text File Analyser
+
+- Built using Python.
+- Reads `.txt` and `.md` files from a folder.
+- Calculates word counts.
+- Identifies the top 10 keywords in each file.
+- Generates a structured JSON report.
+- Includes basic error handling.
+
+## Learning, Building & Experimenting
+
+This repository documents my journey of learning, building projects, and developing practical AI Engineering skills.
 
 ---
 
-_Learning, building, experimenting, and growing into an AI Engineer._
+*Learning, building, experimenting, and growing into an AI Engineer.*
