@@ -19,6 +19,7 @@ Build strong foundations in AI Engineering and develop the skills required to be
 | Stage | Status |
 |---|---|
 | Python Engineering | In Progress |
+| APIs, HTTP & FastAPI | Completed |
 | AI & ML Foundations | Not Started |
 | Deep Learning | Not Started |
 | NLP | Not Started |
@@ -42,6 +43,16 @@ Build strong foundations in AI Engineering and develop the skills required to be
 - Identifies the top 10 keywords in each file.
 - Generates a structured JSON report.
 - Includes basic error handling.
+
+### 2. Text Analysis API
+
+- Built using Python and FastAPI.
+- Created REST API endpoints using GET and POST methods.
+- Validates incoming requests using Pydantic.
+- Uses response models to structure API responses.
+- Calculates word and character counts.
+- Integrates an external Dad Joke API using HTTPX.
+- Includes request error handling.
 
 ## Learning, Building & Experimenting
 
